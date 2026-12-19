@@ -25,7 +25,7 @@ export function CtaBanner({
       <div className="container-x py-24 sm:py-32">
         <Reveal className="mx-auto max-w-3xl text-center">
           <span className="mx-auto block h-12 w-px bg-gradient-to-b from-transparent to-accent" aria-hidden />
-          <h2 className="display mt-8 text-[2.05rem] leading-[1.15] text-white sm:text-5xl">{title}</h2>
+          <h2 className="display mt-8 text-[1.55rem] leading-[1.15] text-white sm:text-[2.25rem]">{title}</h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-white/75">{text}</p>
           <div className="mt-11 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <ButtonLink href="/contact" icon={<ArrowRight className="h-4 w-4" />}>

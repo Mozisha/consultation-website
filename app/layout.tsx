@@ -1,21 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Libre_Caslon_Text, Public_Sans } from "next/font/google";
+import { Cinzel, Raleway } from "next/font/google";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const caslon = Libre_Caslon_Text({
-  variable: "--font-caslon",
+/** Titles and logo wordmark. */
+const cinzel = Cinzel({
+  variable: "--font-cinzel",
   subsets: ["latin"],
-  weight: ["400", "700"],
-  style: ["normal", "italic"],
+  weight: ["500", "600"],
   display: "swap",
 });
 
-const publicSans = Public_Sans({
-  variable: "--font-public-sans",
+const raleway = Raleway({
+  variable: "--font-raleway",
+  style: ["normal", "italic"],
   subsets: ["latin"],
   display: "swap",
 });
@@ -53,7 +54,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${caslon.variable} ${publicSans.variable}`}>
+    <html lang="en" className={`${cinzel.variable} ${raleway.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"

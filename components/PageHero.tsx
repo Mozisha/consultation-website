@@ -31,7 +31,7 @@ export function PageHero({
 
       <div className="container-x py-24 sm:py-32 lg:py-36">
         <Reveal className="max-w-3xl">
-          <h1 className="display text-[2.2rem] leading-[1.12] text-white sm:text-5xl lg:text-[3.55rem]">
+          <h1 className="display text-[1.65rem] leading-[1.12] text-white sm:text-[2.25rem] lg:text-[2.65rem]">
             {title}
           </h1>
           {intro && <p className="mt-7 max-w-2xl text-lg leading-relaxed text-white/75">{intro}</p>}

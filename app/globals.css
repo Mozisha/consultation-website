@@ -14,8 +14,8 @@
   --color-ink: #151c28;
   --color-muted: #5e6676;
 
-  --font-serif: var(--font-caslon), "Libre Caslon Text", Georgia, serif;
-  --font-sans: var(--font-public-sans), "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-title: var(--font-cinzel), "Cinzel", Georgia, serif;
+  --font-sans: var(--font-raleway), "Raleway", ui-sans-serif, system-ui, sans-serif;
 
   --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -27,6 +27,8 @@
   }
   body {
     @apply bg-ivory font-sans text-ink antialiased;
+    /* Raleway defaults to old-style figures; keep numbers (e.g. phone) even. */
+    font-variant-numeric: lining-nums;
   }
   ::selection {
     background: var(--color-accent-light);
@@ -49,7 +51,7 @@
   }
 
   .display {
-    @apply font-serif font-normal tracking-[-0.015em] text-balance;
+    @apply font-title font-medium tracking-[0.01em] text-balance;
   }
 
   .link-underline {

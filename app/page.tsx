@@ -55,7 +55,7 @@ export default function HomePage() {
               aria-hidden
             />
             <div className="absolute bottom-6 left-6 max-w-[15rem] bg-navy/90 p-6 backdrop-blur-sm sm:bottom-10 sm:-left-8 lg:-left-10">
-              <p className="font-serif text-[1.3rem] leading-snug text-white">Guidance at every stage</p>
+              <p className="font-title text-[1.05rem] leading-snug text-white">Guidance at every stage</p>
             </div>
           </Reveal>
 
@@ -115,7 +115,7 @@ export default function HomePage() {
               tone="light"
               title={
                 <>
-                  Why Choose <span className="text-accent-light italic">Seven Oceans</span> Solutions?
+                  Why Choose <span className="text-accent-light">Seven Oceans</span> Solutions?
                 </>
               }
             />
@@ -123,7 +123,7 @@ export default function HomePage() {
               {reasons.map((r, i) => (
                 <Reveal as="li" key={r.title} delay={i * 0.08}>
                   <r.icon className="h-7 w-7 text-accent-light" strokeWidth={1.25} aria-hidden />
-                  <h3 className="mt-5 font-serif text-[1.25rem] leading-tight text-white">{r.title}</h3>
+                  <h3 className="mt-5 font-title text-[1.05rem] leading-tight text-white">{r.title}</h3>
                   <p className="mt-2 text-[0.93rem] text-white/65">{r.text}</p>
                 </Reveal>
               ))}

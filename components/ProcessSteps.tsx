@@ -26,10 +26,10 @@ export function ProcessSteps() {
       {steps.map((step, i) => (
         <Reveal as="li" key={step.title} delay={i * 0.1} className="relative">
           <div className="flex items-center gap-5 lg:flex-col lg:items-start">
-            <span className="relative z-10 flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-full border border-accent/50 bg-ivory font-serif text-[1.3rem] text-accent-deep">
+            <span className="relative z-10 flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-full border border-accent/50 bg-ivory font-title text-[1.05rem] text-accent-deep">
               {String(i + 1).padStart(2, "0")}
             </span>
-            <h3 className="font-serif text-[1.35rem] leading-tight text-navy lg:mt-4">{step.title}</h3>
+            <h3 className="font-title text-[1.1rem] leading-tight text-navy lg:mt-4">{step.title}</h3>
           </div>
           <p className="mt-4 text-[0.95rem] leading-relaxed text-muted lg:pr-4">{step.text}</p>
         </Reveal>

@@ -10,7 +10,6 @@
 export const site = {
   name: "Seven Oceans Solutions",
   shortName: "Seven Oceans",
-  tagline: "Reliable Guidance. Clear Processes. Global Opportunities.",
   description:
     "Independent passport and immigration assistance: Nigerian passport application support, application tracking, NIN, eVisa and travel documentation guidance.",
 

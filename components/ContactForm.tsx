@@ -67,7 +67,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
         <span className="flex h-16 w-16 items-center justify-center rounded-full bg-navy text-accent-light">
           <CircleCheck className="h-8 w-8" strokeWidth={1.4} aria-hidden />
         </span>
-        <h3 className="display mt-8 text-[1.9rem] text-navy">
+        <h3 className="display mt-8 text-[1.4rem] text-navy">
           Thank you{state.name ? `, ${state.name}` : ""}.
         </h3>
         <p className="mt-4 max-w-md text-[1.02rem] leading-relaxed text-muted">

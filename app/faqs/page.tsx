@@ -35,7 +35,7 @@ export default function FaqsPage() {
       <PageHero
         title={
           <>
-            Frequently asked <span className="text-accent-light italic">questions</span>
+            Frequently asked <span className="text-accent-light">questions</span>
           </>
         }
         intro="Quick answers to common questions."
@@ -47,7 +47,7 @@ export default function FaqsPage() {
         <div className="container-x grid gap-16 lg:grid-cols-12">
           <aside className="lg:col-span-4">
             <Reveal className="lg:sticky lg:top-28">
-              <h2 className="display text-[1.9rem] leading-tight text-navy">We are here to help</h2>
+              <h2 className="display text-[1.4rem] leading-tight text-navy">We are here to help</h2>
               <div className="mt-8 flex flex-col gap-3">
                 <ButtonLink
                   href={whatsappLink(defaultWhatsappMessage)}

@@ -18,7 +18,7 @@ export function SectionHeading({
   return (
     <Reveal className={`${centered ? "mx-auto text-center" : ""} max-w-2xl ${className}`}>
       <h2
-        className={`display text-[1.9rem] leading-[1.15] sm:text-[2.6rem] ${
+        className={`display text-[1.4rem] leading-[1.15] sm:text-[1.95rem] ${
           tone === "light" ? "text-white" : "text-navy"
         }`}
       >

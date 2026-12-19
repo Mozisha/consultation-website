@@ -23,7 +23,7 @@ export default function ServicesPage() {
       <PageHero
         title={
           <>
-            Clear guidance for your <span className="text-accent-light italic">passport &amp; travel</span> documentation
+            Clear guidance for your <span className="text-accent-light">passport &amp; travel</span> documentation
           </>
         }
         intro="Clear, practical help with your applications."
@@ -62,7 +62,7 @@ export default function ServicesPage() {
                 ))}
               </ol>
               <div className="mt-10 border-t border-ink/10 pt-8">
-                <p className="font-serif text-[1.1rem] text-navy">Not sure what you need?</p>
+                <p className="font-title text-[0.9rem] text-navy">Not sure what you need?</p>
                 <Link
                   href="/contact"
                   className="group mt-4 inline-flex items-center gap-2 text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-navy"
@@ -85,9 +85,9 @@ export default function ServicesPage() {
                       <span className="flex h-16 w-16 items-center justify-center rounded-full bg-navy text-accent-light">
                         <ServiceIcon name={s.icon} className="h-7 w-7" />
                       </span>
-                      <span className="font-serif text-[1.1rem] text-accent-deep">Service 0{i + 1}</span>
+                      <span className="font-title text-[0.9rem] text-accent-deep">Service 0{i + 1}</span>
                     </div>
-                    <h2 className="display mt-8 text-[1.85rem] leading-[1.1] text-navy sm:text-[2.6rem]">{s.title}</h2>
+                    <h2 className="display mt-8 text-[1.4rem] leading-[1.1] text-navy sm:text-[1.95rem]">{s.title}</h2>
                     <p className="mt-5 max-w-3xl text-[1.08rem] leading-relaxed text-muted">{s.description}</p>
                   </Reveal>
 
@@ -143,7 +143,7 @@ export default function ServicesPage() {
                     delay={0.12}
                     className="mt-8 flex flex-col gap-5 bg-navy p-7 sm:flex-row sm:items-center sm:justify-between sm:p-8"
                   >
-                    <p className="font-serif text-[1.2rem] leading-snug text-white">
+                    <p className="font-title text-[1rem] leading-snug text-white">
                       Need help with {s.shortTitle.toLowerCase()}?
                     </p>
                     <div className="flex flex-col gap-3 sm:flex-row">
@@ -184,7 +184,7 @@ export default function ServicesPage() {
         <div className="absolute inset-0 bg-navy/55" />
         <div className="absolute inset-0 flex items-center">
           <div className="container-x">
-            <p className="display max-w-2xl text-[1.6rem] leading-snug text-white sm:text-[2.2rem]">
+            <p className="max-w-2xl text-[1.45rem] leading-snug font-light text-balance text-white sm:text-[1.95rem]">
               Good preparation makes all the difference.
             </p>
           </div>

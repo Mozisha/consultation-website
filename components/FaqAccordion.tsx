@@ -28,7 +28,7 @@ export function FaqAccordion({ items, defaultOpen = 0 }: { items: Faq[]; default
                 className="group flex w-full items-center justify-between gap-6 py-6 text-left sm:py-7"
               >
                 <span
-                  className={`font-serif text-[1.1rem] leading-snug transition-colors duration-300 sm:text-[1.3rem] ${
+                  className={`text-[1.05rem] leading-snug font-medium transition-colors duration-300 sm:text-[1.15rem] ${
                     isOpen ? "text-accent-deep" : "text-navy group-hover:text-accent-deep"
                   }`}
                 >

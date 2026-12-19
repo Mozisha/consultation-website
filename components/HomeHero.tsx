@@ -4,7 +4,6 @@ import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { ButtonLink } from "./Button";
-import { site } from "@/lib/site";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -45,9 +44,9 @@ export function HomeHero() {
         <div className="max-w-3xl">
           <motion.h1
             {...rise(0.3)}
-            className="display text-[2.45rem] leading-[1.1] text-white sm:text-6xl lg:text-[4.6rem]"
+            className="display text-[1.85rem] leading-[1.1] text-white sm:text-[2.8rem] lg:text-[3.45rem]"
           >
-            Your Journey Begins With the <em className="text-accent-light italic">Right Guidance.</em>
+            Your Journey Begins With the <span className="text-accent-light">Right Guidance.</span>
           </motion.h1>
           <motion.p {...rise(0.45)} className="mt-8 max-w-xl text-lg leading-relaxed text-white/75 sm:text-xl">
             Passport and immigration assistance, made simpler.
@@ -60,13 +59,8 @@ export function HomeHero() {
               Speak With an Advisor
             </ButtonLink>
           </motion.div>
-          <motion.div {...rise(0.75)} className="mt-12 flex items-center gap-4">
-            <span className="h-px w-10 bg-accent" aria-hidden />
-            <p className="font-serif text-base text-white/80 italic sm:text-[1.1rem]">{site.tagline}</p>
-          </motion.div>
         </div>
       </div>
-
     </section>
   );
 }

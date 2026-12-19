@@ -125,7 +125,7 @@ export function Navbar() {
                       onNavigate={() => setOpen(false)}
                       onClick={() => setOpen(false)}
                       aria-current={isActive(item.href) ? "page" : undefined}
-                      className={`flex items-baseline gap-4 border-b border-white/10 py-5 font-serif text-[1.7rem] ${
+                      className={`flex items-baseline gap-4 border-b border-white/10 py-5 font-title text-[1.4rem] ${
                         isActive(item.href) ? "text-accent-light" : "text-white"
                       }`}
                     >

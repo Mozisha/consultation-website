@@ -47,7 +47,7 @@ export default function AboutPage() {
       <PageHero
         title={
           <>
-            Your Trusted Partner for Passport and <span className="text-accent-light italic">Immigration</span>{" "}
+            Your Trusted Partner for Passport and <span className="text-accent-light">Immigration</span>{" "}
             Assistance.
           </>
         }
@@ -64,7 +64,7 @@ export default function AboutPage() {
           </div>
           <div className="lg:col-span-7">
             <Reveal className="space-y-6 text-[1.05rem] leading-relaxed text-muted">
-              <p className="font-serif text-[1.4rem] leading-snug text-navy">
+              <p className="text-[1.3rem] leading-snug font-light text-navy">
                 Seven Oceans Solutions is an independent consultancy helping clients with passports, NIN,
                 eVisas and travel documents.
               </p>
@@ -97,8 +97,8 @@ export default function AboutPage() {
             ].map((b, i) => (
               <Reveal key={b.label} delay={i * 0.1} className="bg-navy p-10 sm:p-14">
                 <b.icon className="h-8 w-8 text-accent-light" strokeWidth={1.2} aria-hidden />
-                <h2 className="mt-8 font-serif text-[1.3rem] text-accent-light">{b.label}</h2>
-                <p className="mt-4 font-serif text-[1.5rem] leading-snug text-white sm:text-[1.7rem]">{b.text}</p>
+                <h2 className="mt-8 font-title text-[1.05rem] text-accent-light">{b.label}</h2>
+                <p className="mt-4 text-[1.35rem] leading-snug font-light text-white sm:text-[1.55rem]">{b.text}</p>
               </Reveal>
             ))}
           </div>
@@ -127,9 +127,9 @@ export default function AboutPage() {
             <ul className="mt-10 space-y-6">
               {principles.map((p, i) => (
                 <Reveal as="li" key={p.title} delay={i * 0.06} className="flex gap-6">
-                  <span className="font-serif text-[1.1rem] text-accent-deep">0{i + 1}</span>
+                  <span className="font-title text-[0.9rem] text-accent-deep">0{i + 1}</span>
                   <div>
-                    <h3 className="font-serif text-[1.2rem] text-navy">{p.title}</h3>
+                    <h3 className="font-title text-[1rem] text-navy">{p.title}</h3>
                     <p className="mt-1 text-[0.95rem] text-muted">{p.text}</p>
                   </div>
                 </Reveal>
@@ -144,7 +144,7 @@ export default function AboutPage() {
         <div className="container-x">
           <Reveal className="mx-auto max-w-4xl text-center">
             <Compass className="mx-auto h-9 w-9 text-accent-deep" strokeWidth={1.2} aria-hidden />
-            <p className="display mt-8 text-[1.6rem] leading-snug text-navy sm:text-[2.2rem]">
+            <p className="mt-8 text-[1.45rem] leading-snug font-light text-balance text-navy sm:text-[1.95rem]">
               Honest, professional help, while{" "}
               <span className="text-accent-deep italic">official decisions rest with the authorities</span>.
             </p>

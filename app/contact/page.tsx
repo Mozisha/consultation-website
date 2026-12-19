@@ -65,7 +65,7 @@ export default function ContactPage() {
       <PageHero
         title={
           <>
-            Speak with an <span className="text-accent-light italic">advisor</span>
+            Speak with an <span className="text-accent-light">advisor</span>
           </>
         }
         intro="We're here to guide you through the next steps."
@@ -78,7 +78,7 @@ export default function ContactPage() {
         <div className="container-x">
           <Reveal className="grid items-center gap-8 bg-navy p-8 text-white shadow-[0_30px_60px_-30px_rgba(11,26,48,0.6)] sm:p-12 lg:grid-cols-[1fr_auto]">
             <div>
-              <h2 className="display text-[1.6rem] text-white sm:text-[1.9rem]">Need Help With Your Application?</h2>
+              <h2 className="display text-[1.2rem] text-white sm:text-[1.4rem]">Need Help With Your Application?</h2>
               <p className="mt-3 max-w-2xl text-white/75">
                 Our team is available to discuss your documentation needs and guide you through the next steps.
               </p>
@@ -109,7 +109,7 @@ export default function ContactPage() {
           {/* Form */}
           <div id="enquiry" className="scroll-mt-28 lg:col-span-7">
             <Reveal>
-              <h2 className="display text-[1.9rem] text-navy sm:text-[2.6rem]">How can we help?</h2>
+              <h2 className="display text-[1.4rem] text-navy sm:text-[1.95rem]">How can we help?</h2>
             </Reveal>
             <Reveal delay={0.1} className="relative mt-12">
               <Suspense fallback={<ContactForm />}>
@@ -131,7 +131,7 @@ export default function ContactPage() {
                 />
               </div>
               <div className="border border-t-0 border-ink/10 bg-white p-8 sm:p-10">
-                <h2 className="font-serif text-[1.3rem] text-navy">Contact details</h2>
+                <h2 className="font-title text-[1.05rem] text-navy">Contact details</h2>
                 <dl className="mt-8 space-y-6">
                   {details.map((d) => (
                     <div key={d.label} className="flex gap-4">

@@ -22,9 +22,9 @@ export function ServiceGrid() {
               <span className="flex h-14 w-14 items-center justify-center rounded-full border border-navy/15 text-navy transition-all duration-500 ease-premium group-hover:border-accent group-hover:bg-navy-800 group-hover:text-accent-light">
                 <ServiceIcon name={s.icon} className="h-6 w-6" />
               </span>
-              <span className="font-serif text-base text-ink/25">0{i + 1}</span>
+              <span className="font-title text-[0.8rem] text-ink/25">0{i + 1}</span>
             </div>
-            <h3 className="mt-8 font-serif text-[1.35rem] leading-tight text-navy">{s.title}</h3>
+            <h3 className="mt-8 font-title text-[1.1rem] leading-tight text-navy">{s.title}</h3>
             <p className="mt-4 flex-1 text-[0.95rem] leading-relaxed text-muted">{s.summary}</p>
             <span className="mt-8 inline-flex items-center gap-2 text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors group-hover:text-accent-deep">
               Learn More
