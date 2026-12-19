@@ -24,10 +24,10 @@ export function PageHero({
         fill
         preload
         sizes="100vw"
-        className="-z-20 object-cover object-center opacity-60"
+        className="-z-20 object-cover object-center"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/85 to-navy/40" />
-      <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-navy/80 to-transparent" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy/90 via-navy/60 to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 -z-10 h-32 bg-gradient-to-t from-navy/50 to-transparent" />
 
       <div className="container-x py-24 sm:py-32 lg:py-36">
         <Reveal className="max-w-3xl">

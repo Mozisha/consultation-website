@@ -37,8 +37,8 @@ export function HomeHero() {
         />
       </motion.div>
       {/* Overlays for legibility */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy/95 via-navy/75 to-navy/25" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy via-transparent to-navy/40" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy/90 via-navy/55 to-transparent" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy/70 via-transparent to-navy/30" />
 
       <div className="container-x flex flex-1 flex-col justify-center pt-32 pb-20 sm:pt-40">
         <div className="max-w-3xl">
