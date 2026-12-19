@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Seven Oceans Solutions — Website
 
-## Getting Started
-
-First, run the development server:
+Next.js 16 (App Router, Cache Components) · TypeScript · Tailwind CSS v4 · Lucide · Framer Motion
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev     # http://localhost:3000
+npm run build && npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where to edit content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| What | File |
+| --- | --- |
+| Phone, WhatsApp, email, address, hours, social links, site URL | `lib/site.ts` |
+| Flyer claims (9 working days, 3–5 working days, free counselling) | `lib/site.ts`: set `publishFlyerClaims: true` once the client confirms them |
+| Service titles, descriptions, "what this involves", documents | `lib/services.ts` |
+| FAQ questions and answers | `lib/faqs.ts` |
+| Logo (placeholder built from the flyer) | `components/Logo.tsx`, plus `app/icon.svg` for the favicon |
+| Photography | `public/images/` (replace files, keeping the same names) |
+| Brand colours and fonts | `app/globals.css` (`@theme`) and `app/layout.tsx` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Content still waiting on the client shows as a dashed gold "Client to provide" or "to be confirmed" box. To find every one, search the code for `<Placeholder`, `PendingValue` and `null` in `lib/site.ts`. The TC Document service has a `pendingNote` in `lib/services.ts`.
 
-## Learn More
+## Contact form
 
-To learn more about Next.js, take a look at the following resources:
+The form is validated in the browser and again on the server (`app/contact/actions.ts`). To deliver enquiries, set `CONTACT_WEBHOOK_URL` to an endpoint that accepts JSON, such as Formspree, Make, Zapier or a Slack webhook. Without it, enquiries are only logged on the server.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Set `NEXT_PUBLIC_SITE_URL` to the live domain so canonical URLs, the sitemap and robots.txt are correct.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Photography
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The photographs are from Unsplash (free to use under the Unsplash License). Replace them with the client's own imagery when it is available.

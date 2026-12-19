@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-deep: #063b2e;
+  --color-emerald-900: #052e24;
+  --color-emerald-800: #0a4a3a;
+  --color-navy: #071b22;
+  --color-navy-800: #0c2630;
+  --color-gold: #d9a441;
+  --color-gold-warm: #f2c46d;
+  --color-gold-deep: #b8862c;
+  --color-ivory: #f8f7f2;
+  --color-ivory-200: #efede4;
+  --color-ink: #13201d;
+  --color-muted: #5b6763;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-ivory font-sans text-ink antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  ::selection {
+    background: var(--color-gold-warm);
+    color: var(--color-navy);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8 lg:px-10;
+  }
+
+  .display {
+    @apply font-serif font-medium tracking-[-0.01em] text-balance;
+  }
+
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.4s var(--ease-premium);
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+  }
+
+  /* Subtle grain to soften flat dark surfaces. */
+  .grain {
+    position: relative;
+    isolation: isolate;
+  }
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .field {
+    @apply w-full rounded-sm border border-ink/15 bg-white px-4 py-3.5 text-[0.95rem] text-ink placeholder:text-muted/60 transition-colors duration-200 outline-none;
+  }
+  .field:hover {
+    @apply border-ink/30;
+  }
+  .field:focus {
+    @apply border-gold ring-2 ring-gold/20;
+  }
+  .field[aria-invalid="true"] {
+    @apply border-red-700/70 ring-red-700/10;
+  }
+}
