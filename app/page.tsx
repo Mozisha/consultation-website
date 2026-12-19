@@ -4,9 +4,9 @@ import { ArrowRight, Headset, HandHeart, MessagesSquare, Route } from "lucide-re
 import { HomeHero } from "@/components/HomeHero";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceGrid } from "@/components/ServiceGrid";
-import { ProcessSteps } from "@/components/ProcessSteps";
+import { StepCards } from "@/components/StepCards";
 import { CtaBanner } from "@/components/CtaBanner";
-import { Reveal } from "@/components/Reveal";
+import { Reveal, RevealGroup, RevealItem } from "@/components/Reveal";
 import { ButtonLink } from "@/components/Button";
 
 const reasons = [
@@ -119,15 +119,15 @@ export default function HomePage() {
                 </>
               }
             />
-            <ul className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2">
-              {reasons.map((r, i) => (
-                <Reveal as="li" key={r.title} delay={i * 0.08}>
+            <RevealGroup as="ul" stagger={0.09} className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2">
+              {reasons.map((r) => (
+                <RevealItem as="li" key={r.title}>
                   <r.icon className="h-7 w-7 text-accent-light" strokeWidth={1.25} aria-hidden />
                   <h3 className="mt-5 font-title text-[1.05rem] leading-tight text-white">{r.title}</h3>
                   <p className="mt-2 text-[0.93rem] text-white/65">{r.text}</p>
-                </Reveal>
+                </RevealItem>
               ))}
-            </ul>
+            </RevealGroup>
           </div>
 
           <Reveal delay={0.15} className="relative">
@@ -146,16 +146,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* How it works */}
-      <section className="py-24 sm:py-32">
+      {/* How it works: pinned, stacking step cards */}
+      <section>
         <div className="container-x">
-          <SectionHeading
-            align="center"
-            title="How It Works"
-          />
-          <div className="mt-20">
-            <ProcessSteps />
-          </div>
+          <StepCards>
+            <SectionHeading align="center" title="How It Works" />
+          </StepCards>
         </div>
       </section>
 

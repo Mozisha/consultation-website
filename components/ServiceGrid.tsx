@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { services } from "@/lib/services";
 import { ServiceIcon } from "./ServiceIcon";
-import { Reveal } from "./Reveal";
+import { RevealGroup, RevealItem } from "./Reveal";
 
 /**
  * Six services in a hairline grid: one shared frame rather than
@@ -10,9 +10,9 @@ import { Reveal } from "./Reveal";
  */
 export function ServiceGrid() {
   return (
-    <ul className="grid gap-px overflow-hidden border border-ink/10 bg-ink/10 sm:grid-cols-2 lg:grid-cols-3">
+    <RevealGroup as="ul" stagger={0.08} className="grid gap-px overflow-hidden border border-ink/10 bg-ink/10 sm:grid-cols-2 lg:grid-cols-3">
       {services.map((s, i) => (
-        <Reveal as="li" key={s.slug} delay={(i % 3) * 0.08} className="bg-white">
+        <RevealItem as="li" key={s.slug} className="bg-white">
           <Link
             href={`/services#service-${s.slug}`}
             className="group relative flex h-full flex-col p-8 transition-colors duration-500 ease-premium hover:bg-ivory sm:p-10"
@@ -31,8 +31,8 @@ export function ServiceGrid() {
               <ArrowRight className="h-4 w-4 transition-transform duration-500 ease-premium group-hover:translate-x-1" aria-hidden />
             </span>
           </Link>
-        </Reveal>
+        </RevealItem>
       ))}
-    </ul>
+    </RevealGroup>
   );
 }
