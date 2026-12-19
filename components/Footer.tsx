@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+// MapPin and SocialIcons: re-add when the address and social links are restored below.
+import { ArrowUpRight, Mail, MessageCircle, Phone } from "lucide-react";
 import { Logo } from "./Logo";
-import { SocialIcons } from "./SocialIcons";
 import { PendingValue } from "./Placeholder";
 import { nav, site, whatsappLink, defaultWhatsappMessage } from "@/lib/site";
 import { services } from "@/lib/services";
@@ -87,14 +87,16 @@ export function Footer() {
                 <PendingValue label="Email" light />
               )}
             </li>
+            {/* Hidden until the client provides an address (site.contact.address in lib/site.ts).
             <li className="flex gap-3">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
               {site.contact.address ? <span>{site.contact.address}</span> : <PendingValue label="Address" light />}
-            </li>
+            </li> */}
           </ul>
+          {/* Hidden until the client provides social media links (site.social in lib/site.ts).
           <div className="mt-8">
             <SocialIcons />
-          </div>
+          </div> */}
         </div>
       </div>
 

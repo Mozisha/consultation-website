@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Suspense } from "react";
-import { ArrowUpRight, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+// MapPin: re-add to this import when the office address is restored below.
+import { ArrowUpRight, Clock, Mail, MessageCircle, Phone } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
 import { ContactForm } from "@/components/ContactForm";
@@ -48,11 +49,12 @@ export default function ContactPage() {
         <PendingValue label="Email address" />
       ),
     },
-    {
-      icon: MapPin,
-      label: "Office",
-      value: site.contact.address ?? <PendingValue label="Office address" />,
-    },
+    // Hidden until the client provides an office address (set site.contact.address in lib/site.ts).
+    // {
+    //   icon: MapPin,
+    //   label: "Office",
+    //   value: site.contact.address ?? <PendingValue label="Office address" />,
+    // },
     {
       icon: Clock,
       label: "Hours",
