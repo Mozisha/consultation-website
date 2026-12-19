@@ -20,12 +20,12 @@ export function Placeholder({
   return (
     <div
       className={`rounded-sm border border-dashed p-5 ${
-        light ? "border-gold-warm/40 bg-white/[0.03] text-white/70" : "border-gold/60 bg-gold/[0.06] text-muted"
+        light ? "border-accent-light/40 bg-white/[0.03] text-white/70" : "border-accent/60 bg-accent/[0.06] text-muted"
       } ${className}`}
     >
       <p
         className={`flex items-center gap-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] ${
-          light ? "text-gold-warm" : "text-gold-deep"
+          light ? "text-accent-light" : "text-accent-deep"
         }`}
       >
         <PencilLine className="h-3.5 w-3.5" aria-hidden />
@@ -41,7 +41,7 @@ export function PendingValue({ label, light = false }: { label: string; light?: 
   return (
     <span
       className={`inline-flex items-center gap-1.5 rounded-sm border border-dashed px-2 py-0.5 text-xs ${
-        light ? "border-gold-warm/40 text-white/55" : "border-gold/60 text-muted"
+        light ? "border-accent-light/40 text-white/55" : "border-accent/60 text-muted"
       }`}
     >
       {label}: to be confirmed

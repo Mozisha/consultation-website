@@ -1,6 +1,6 @@
 /**
  * ─────────────────────────────────────────────────────────────
- *  SITE CONFIGURATION — the single place to update company details.
+ *  SITE CONFIGURATION: the single place to update company details.
  * ─────────────────────────────────────────────────────────────
  *  Any value set to `null` is still waiting on the client. The site
  *  shows a clearly labelled "to be confirmed" placeholder wherever a

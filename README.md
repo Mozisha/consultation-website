@@ -1,4 +1,4 @@
-# Seven Oceans Solutions — Website
+# Seven Oceans Solutions Website
 
 Next.js 16 (App Router, Cache Components) · TypeScript · Tailwind CSS v4 · Lucide · Framer Motion
 
@@ -19,7 +19,7 @@ npm run build && npm start
 | Photography | `public/images/` (replace files, keeping the same names) |
 | Brand colours and fonts | `app/globals.css` (`@theme`) and `app/layout.tsx` |
 
-Content still waiting on the client shows as a dashed gold "Client to provide" or "to be confirmed" box. To find every one, search the code for `<Placeholder`, `PendingValue` and `null` in `lib/site.ts`. The TC Document service has a `pendingNote` in `lib/services.ts`.
+Content still waiting on the client shows as a dashed accent "Client to provide" or "to be confirmed" box. To find every one, search the code for `<Placeholder`, `PendingValue` and `null` in `lib/site.ts`. The TC Document service has a `pendingNote` in `lib/services.ts`.
 
 ## Contact form
 

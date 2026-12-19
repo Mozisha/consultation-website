@@ -50,7 +50,7 @@ export function SocialIcons() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={labels[key]}
-                className={`${base} text-white/70 hover:border-gold hover:text-gold-warm`}
+                className={`${base} text-white/70 hover:border-accent hover:text-accent-light`}
               >
                 {icon}
               </a>

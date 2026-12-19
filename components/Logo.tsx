@@ -2,14 +2,14 @@ import Link from "next/link";
 
 /**
  * Brand logo placeholder built from the flyer's identity: a globe with
- * golden waves and the SEVEN OCEANS / SOLUTIONS wordmark.
+ * waves and the SEVEN OCEANS / SOLUTIONS wordmark.
  *
  * To use the official artwork, put it in /public/brand/ (SVG preferred)
  * and swap <LogoMark /> and the wordmark below for a next/image <Image>.
  */
 export function LogoMark({ className = "h-10 w-10" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 48 48" className={`text-gold ${className}`} aria-hidden="true" fill="none">
+    <svg viewBox="0 0 48 48" className={`text-accent ${className}`} aria-hidden="true" fill="none">
       {/* Globe */}
       <circle cx="24" cy="19" r="13" stroke="currentColor" strokeWidth="1.4" />
       <ellipse cx="24" cy="19" rx="5.5" ry="13" stroke="currentColor" strokeWidth="1.1" />
@@ -48,13 +48,13 @@ export function Logo({
     >
       <LogoMark className="h-10 w-10 shrink-0 transition-transform duration-700 ease-premium group-hover:rotate-[8deg]" />
       <span className="flex flex-col leading-none">
-        <span className={`font-serif text-[1.3rem] font-semibold tracking-[0.12em] ${text}`}>
+        <span className={`font-serif text-[1.1rem] font-bold tracking-[0.08em] ${text}`}>
           SEVEN OCEANS
         </span>
-        <span className="mt-1 flex items-center gap-2 text-[0.58rem] font-semibold tracking-[0.42em] text-gold">
-          <span className="h-px w-3 bg-gold/70" />
+        <span className="mt-1 flex items-center gap-2 text-[0.58rem] font-semibold tracking-[0.42em] text-accent">
+          <span className="h-px w-3 bg-accent/70" />
           SOLUTIONS
-          <span className="h-px w-3 bg-gold/70" />
+          <span className="h-px w-3 bg-accent/70" />
         </span>
       </span>
     </Link>

@@ -41,7 +41,7 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ease-premium ${
         solid
-          ? "bg-navy/95 shadow-[0_1px_0_rgba(217,164,65,0.18)] backdrop-blur-md"
+          ? "bg-navy/95 shadow-[0_1px_0_rgba(147,182,255,0.18)] backdrop-blur-md"
           : "bg-gradient-to-b from-navy/70 to-transparent"
       }`}
     >
@@ -60,12 +60,12 @@ export function Navbar() {
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
                   className={`relative py-2 text-[0.82rem] font-medium tracking-[0.06em] transition-colors duration-300 ${
-                    isActive(item.href) ? "text-gold-warm" : "text-white/80 hover:text-white"
+                    isActive(item.href) ? "text-accent-light" : "text-white/80 hover:text-white"
                   }`}
                 >
                   {item.label}
                   <span
-                    className={`absolute -bottom-0.5 left-0 h-px bg-gold transition-all duration-500 ease-premium ${
+                    className={`absolute -bottom-0.5 left-0 h-px bg-accent transition-all duration-500 ease-premium ${
                       isActive(item.href) ? "w-full" : "w-0"
                     }`}
                   />
@@ -78,13 +78,13 @@ export function Navbar() {
         <div className="hidden items-center gap-5 lg:flex">
           <a
             href={site.contact.phoneHref}
-            className="flex items-center gap-2 text-[0.8rem] font-medium text-white/75 transition-colors hover:text-gold-warm xl:flex"
+            className="flex items-center gap-2 text-[0.8rem] font-medium text-white/75 transition-colors hover:text-accent-light xl:flex"
           >
-            <Phone className="h-3.5 w-3.5 text-gold" aria-hidden />
+            <Phone className="h-3.5 w-3.5 text-accent" aria-hidden />
             <span className="hidden xl:inline">{site.contact.phoneDisplay}</span>
             <span className="sr-only xl:hidden">Call {site.contact.phoneDisplay}</span>
           </a>
-          <Link href="/contact" className={buttonClass("gold", "px-5 py-3 text-[0.72rem]")}>
+          <Link href="/contact" className={buttonClass("accent", "px-5 py-3 text-[0.72rem]")}>
             Get Assistance
           </Link>
         </div>
@@ -95,7 +95,7 @@ export function Navbar() {
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
-          className="relative flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-gold lg:hidden"
+          className="relative flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-accent lg:hidden"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -125,11 +125,11 @@ export function Navbar() {
                       onNavigate={() => setOpen(false)}
                       onClick={() => setOpen(false)}
                       aria-current={isActive(item.href) ? "page" : undefined}
-                      className={`flex items-baseline gap-4 border-b border-white/10 py-5 font-serif text-[2rem] ${
-                        isActive(item.href) ? "text-gold-warm" : "text-white"
+                      className={`flex items-baseline gap-4 border-b border-white/10 py-5 font-serif text-[1.7rem] ${
+                        isActive(item.href) ? "text-accent-light" : "text-white"
                       }`}
                     >
-                      <span className="font-sans text-xs tracking-[0.2em] text-gold/70">0{i + 1}</span>
+                      <span className="font-sans text-xs tracking-[0.2em] text-accent/70">0{i + 1}</span>
                       {item.label}
                     </Link>
                   </motion.li>
@@ -144,7 +144,7 @@ export function Navbar() {
                 <Link
                   href="/contact"
                   onClick={() => setOpen(false)}
-                  className={buttonClass("gold", "w-full")}
+                  className={buttonClass("accent", "w-full")}
                 >
                   Get Assistance
                 </Link>

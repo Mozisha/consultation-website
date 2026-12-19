@@ -65,10 +65,10 @@ export default function ContactPage() {
       <PageHero
         title={
           <>
-            Speak with an <span className="text-gold-warm italic">advisor</span>
+            Speak with an <span className="text-accent-light italic">advisor</span>
           </>
         }
-        intro="Tell us what you need help with and our team will guide you through the next steps."
+        intro="We're here to guide you through the next steps."
         image="/images/phone-contact.jpg"
         imageAlt="A person using a mobile phone"
       />
@@ -76,14 +76,14 @@ export default function ContactPage() {
       {/* Need help band */}
       <section className="relative z-10 -mt-14">
         <div className="container-x">
-          <Reveal className="grid items-center gap-8 bg-emerald-deep p-8 text-white shadow-[0_30px_60px_-30px_rgba(7,27,34,0.6)] sm:p-12 lg:grid-cols-[1fr_auto]">
+          <Reveal className="grid items-center gap-8 bg-navy p-8 text-white shadow-[0_30px_60px_-30px_rgba(11,26,48,0.6)] sm:p-12 lg:grid-cols-[1fr_auto]">
             <div>
-              <h2 className="display text-3xl text-white sm:text-4xl">Need Help With Your Application?</h2>
+              <h2 className="display text-[1.6rem] text-white sm:text-[1.9rem]">Need Help With Your Application?</h2>
               <p className="mt-3 max-w-2xl text-white/75">
                 Our team is available to discuss your documentation needs and guide you through the next steps.
               </p>
               {site.publishFlyerClaims && site.flyerClaims.freeCounselling && (
-                <p className="mt-4 text-sm font-semibold tracking-wide text-gold-warm">
+                <p className="mt-4 text-sm font-semibold tracking-wide text-accent-light">
                   Free initial counselling available.
                 </p>
               )}
@@ -109,11 +109,7 @@ export default function ContactPage() {
           {/* Form */}
           <div id="enquiry" className="scroll-mt-28 lg:col-span-7">
             <Reveal>
-              <h2 className="display text-4xl text-navy sm:text-5xl">How can we help?</h2>
-              <p className="mt-5 max-w-xl text-muted">
-                Complete the form below and we will get back to you. Fields marked{" "}
-                <span className="text-gold-deep">*</span> are required.
-              </p>
+              <h2 className="display text-[1.9rem] text-navy sm:text-[2.6rem]">How can we help?</h2>
             </Reveal>
             <Reveal delay={0.1} className="relative mt-12">
               <Suspense fallback={<ContactForm />}>
@@ -135,11 +131,11 @@ export default function ContactPage() {
                 />
               </div>
               <div className="border border-t-0 border-ink/10 bg-white p-8 sm:p-10">
-                <h2 className="font-serif text-2xl text-navy">Contact details</h2>
+                <h2 className="font-serif text-[1.3rem] text-navy">Contact details</h2>
                 <dl className="mt-8 space-y-6">
                   {details.map((d) => (
                     <div key={d.label} className="flex gap-4">
-                      <dt className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold/40 text-gold-deep">
+                      <dt className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-accent/40 text-accent-deep">
                         <d.icon className="h-4 w-4" aria-hidden />
                         <span className="sr-only">{d.label}</span>
                       </dt>
@@ -156,16 +152,15 @@ export default function ContactPage() {
                   href={whatsappLink(defaultWhatsappMessage)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group mt-10 flex items-center justify-between gap-4 bg-navy px-6 py-5 text-white transition-colors hover:bg-emerald-deep"
+                  className="group mt-10 flex items-center justify-between gap-4 bg-navy px-6 py-5 text-white transition-colors hover:bg-navy-800"
                 >
                   <span className="flex items-center gap-3">
-                    <MessageCircle className="h-5 w-5 text-gold-warm" aria-hidden />
+                    <MessageCircle className="h-5 w-5 text-accent-light" aria-hidden />
                     <span>
                       <span className="block text-sm font-semibold">Message us on WhatsApp</span>
-                      <span className="block text-xs text-white/60">Usually the quickest way to reach us</span>
                     </span>
                   </span>
-                  <ArrowUpRight className="h-5 w-5 text-gold-warm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden />
+                  <ArrowUpRight className="h-5 w-5 text-accent-light transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden />
                 </a>
               </div>
             </Reveal>

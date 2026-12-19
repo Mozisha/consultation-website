@@ -20,12 +20,12 @@ export function CtaBanner({
         sizes="100vw"
         className="-z-20 object-cover object-[center_60%] opacity-55"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/80 to-emerald-deep/60" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/80 to-navy/60" />
 
       <div className="container-x py-24 sm:py-32">
         <Reveal className="mx-auto max-w-3xl text-center">
-          <span className="mx-auto block h-12 w-px bg-gradient-to-b from-transparent to-gold" aria-hidden />
-          <h2 className="display mt-8 text-[2.4rem] leading-[1.08] text-white sm:text-6xl">{title}</h2>
+          <span className="mx-auto block h-12 w-px bg-gradient-to-b from-transparent to-accent" aria-hidden />
+          <h2 className="display mt-8 text-[2.05rem] leading-[1.15] text-white sm:text-5xl">{title}</h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-white/75">{text}</p>
           <div className="mt-11 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <ButtonLink href="/contact" icon={<ArrowRight className="h-4 w-4" />}>

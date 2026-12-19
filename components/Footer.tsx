@@ -7,25 +7,24 @@ import { nav, site, whatsappLink, defaultWhatsappMessage } from "@/lib/site";
 import { services } from "@/lib/services";
 
 export function Footer() {
-  const heading = "text-[0.68rem] font-semibold uppercase tracking-[0.24em] text-gold";
+  const heading = "text-[0.68rem] font-semibold uppercase tracking-[0.24em] text-accent";
   const link = "link-underline text-[0.92rem] text-white/65 transition-colors hover:text-white";
 
   return (
     <footer className="grain relative overflow-hidden bg-navy text-white">
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent/50 to-transparent" />
 
       <div className="container-x grid gap-14 pt-20 pb-14 md:grid-cols-2 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-4">
           <Logo tone="light" />
           <p className="mt-7 max-w-sm text-[0.95rem] leading-relaxed text-white/60">
-            Independent passport and immigration assistance, offering clear guidance through Nigerian
-            passport, NIN, eVisa and travel documentation processes.
+            Independent passport and immigration assistance.
           </p>
           <a
             href={whatsappLink(defaultWhatsappMessage)}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-flex items-center gap-3 rounded-sm border border-gold/40 px-5 py-3 text-[0.78rem] font-semibold uppercase tracking-[0.14em] text-gold-warm transition-colors duration-300 hover:bg-gold hover:text-navy"
+            className="mt-8 inline-flex items-center gap-3 rounded-sm border border-accent/40 px-5 py-3 text-[0.78rem] font-semibold uppercase tracking-[0.14em] text-accent-light transition-colors duration-300 hover:bg-accent hover:text-navy"
           >
             <MessageCircle className="h-4 w-4" aria-hidden />
             Chat on WhatsApp
@@ -62,13 +61,13 @@ export function Footer() {
           <h2 className={heading}>Contact</h2>
           <ul className="mt-6 space-y-4 text-[0.92rem] text-white/70">
             <li className="flex gap-3">
-              <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden />
+              <Phone className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
               <a href={site.contact.phoneHref} className="link-underline hover:text-white">
                 {site.contact.phoneDisplay}
               </a>
             </li>
             <li className="flex gap-3">
-              <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden />
+              <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
               <a
                 href={whatsappLink(defaultWhatsappMessage)}
                 target="_blank"
@@ -79,7 +78,7 @@ export function Footer() {
               </a>
             </li>
             <li className="flex gap-3">
-              <Mail className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden />
+              <Mail className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
               {site.contact.email ? (
                 <a href={`mailto:${site.contact.email}`} className="link-underline hover:text-white">
                   {site.contact.email}
@@ -89,7 +88,7 @@ export function Footer() {
               )}
             </li>
             <li className="flex gap-3">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden />
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
               {site.contact.address ? <span>{site.contact.address}</span> : <PendingValue label="Address" light />}
             </li>
           </ul>
@@ -103,15 +102,12 @@ export function Footer() {
         <div className="container-x py-8">
           <p className="max-w-4xl text-xs leading-relaxed text-white/45">
             <span className="font-semibold text-white/60">Disclaimer:</span> Seven Oceans Solutions is an
-            independent assistance and consultancy service. We are not a government agency and are not
-            affiliated with the Nigeria Immigration Service, the National Identity Management Commission or
-            any other government immigration authority. We do not issue passports, visas or identification
-            documents. All applications are processed, and all decisions made, by the relevant official
-            authorities.
+            independent assistance and consultancy service, not affiliated with any government immigration
+            authority. We do not issue passports, visas or identification documents.
           </p>
           <div className="mt-6 flex flex-col gap-3 text-xs text-white/45 sm:flex-row sm:items-center sm:justify-between">
             <p>© 2026 Seven Oceans Solutions. All Rights Reserved.</p>
-            <Link href="/contact" className="inline-flex items-center gap-1.5 text-white/60 hover:text-gold-warm">
+            <Link href="/contact" className="inline-flex items-center gap-1.5 text-white/60 hover:text-accent-light">
               Speak with an advisor <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
             </Link>
           </div>

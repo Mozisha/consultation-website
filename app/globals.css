@@ -4,18 +4,18 @@
   --color-emerald-deep: #063b2e;
   --color-emerald-900: #052e24;
   --color-emerald-800: #0a4a3a;
-  --color-navy: #071b22;
-  --color-navy-800: #0c2630;
-  --color-gold: #d9a441;
-  --color-gold-warm: #f2c46d;
-  --color-gold-deep: #b8862c;
+  --color-navy: #0b1a30;
+  --color-navy-800: #152a4a;
+  --color-accent: #93b6ff;
+  --color-accent-light: #c4d7ff;
+  --color-accent-deep: #3a66e0;
   --color-ivory: #f8f7f2;
   --color-ivory-200: #efede4;
-  --color-ink: #13201d;
-  --color-muted: #5b6763;
+  --color-ink: #151c28;
+  --color-muted: #5e6676;
 
-  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  --font-sans: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-caslon), "Libre Caslon Text", Georgia, serif;
+  --font-sans: var(--font-public-sans), "Public Sans", ui-sans-serif, system-ui, sans-serif;
 
   --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -27,14 +27,13 @@
   }
   body {
     @apply bg-ivory font-sans text-ink antialiased;
-    font-feature-settings: "ss01", "cv11";
   }
   ::selection {
-    background: var(--color-gold-warm);
+    background: var(--color-accent-light);
     color: var(--color-navy);
   }
   :focus-visible {
-    outline: 2px solid var(--color-gold);
+    outline: 2px solid var(--color-accent);
     outline-offset: 3px;
   }
   @media (prefers-reduced-motion: reduce) {
@@ -50,7 +49,7 @@
   }
 
   .display {
-    @apply font-serif font-medium tracking-[-0.01em] text-balance;
+    @apply font-serif font-normal tracking-[-0.015em] text-balance;
   }
 
   .link-underline {
@@ -87,7 +86,7 @@
     @apply border-ink/30;
   }
   .field:focus {
-    @apply border-gold ring-2 ring-gold/20;
+    @apply border-accent ring-2 ring-accent/20;
   }
   .field[aria-invalid="true"] {
     @apply border-red-700/70 ring-red-700/10;

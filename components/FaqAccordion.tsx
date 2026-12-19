@@ -28,8 +28,8 @@ export function FaqAccordion({ items, defaultOpen = 0 }: { items: Faq[]; default
                 className="group flex w-full items-center justify-between gap-6 py-6 text-left sm:py-7"
               >
                 <span
-                  className={`font-serif text-[1.3rem] leading-snug transition-colors duration-300 sm:text-[1.5rem] ${
-                    isOpen ? "text-emerald-deep" : "text-navy group-hover:text-emerald-deep"
+                  className={`font-serif text-[1.1rem] leading-snug transition-colors duration-300 sm:text-[1.3rem] ${
+                    isOpen ? "text-accent-deep" : "text-navy group-hover:text-accent-deep"
                   }`}
                 >
                   {item.question}
@@ -37,8 +37,8 @@ export function FaqAccordion({ items, defaultOpen = 0 }: { items: Faq[]; default
                 <span
                   className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-all duration-500 ease-premium ${
                     isOpen
-                      ? "rotate-45 border-gold bg-gold text-navy"
-                      : "border-ink/15 text-emerald-deep group-hover:border-gold"
+                      ? "rotate-45 border-accent bg-accent text-navy"
+                      : "border-ink/15 text-navy group-hover:border-accent"
                   }`}
                 >
                   <Plus className="h-4 w-4" aria-hidden />

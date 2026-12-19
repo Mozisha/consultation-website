@@ -64,15 +64,14 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
         role="status"
         aria-live="polite"
       >
-        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-emerald-deep text-gold-warm">
+        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-navy text-accent-light">
           <CircleCheck className="h-8 w-8" strokeWidth={1.4} aria-hidden />
         </span>
-        <h3 className="display mt-8 text-4xl text-navy">
+        <h3 className="display mt-8 text-[1.9rem] text-navy">
           Thank you{state.name ? `, ${state.name}` : ""}.
         </h3>
         <p className="mt-4 max-w-md text-[1.02rem] leading-relaxed text-muted">
-          Your enquiry has been received. A member of our team will be in touch to discuss your
-          documentation needs and the next steps.
+          We&rsquo;ve received your enquiry and will be in touch soon.
         </p>
         <p className="mt-6 text-sm text-muted">Prefer a quicker conversation?</p>
         <div className="mt-3 flex flex-col gap-3 sm:flex-row">
@@ -84,7 +83,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className={buttonClass("gold")}
+            className={buttonClass("accent")}
           >
             <MessageCircle className="h-4 w-4" aria-hidden /> Continue on WhatsApp
           </a>
@@ -145,7 +144,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
 
       <div className="sm:col-span-2">
         <label htmlFor={id("name")} className={label}>
-          Full name <span className="text-gold-deep">*</span>
+          Full name <span className="text-accent-deep">*</span>
         </label>
         <input {...fieldProps("name")} type="text" autoComplete="name" defaultValue={values?.name} placeholder="Your full name" />
         {errorText("name")}
@@ -153,7 +152,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
 
       <div>
         <label htmlFor={id("email")} className={label}>
-          Email address <span className="text-gold-deep">*</span>
+          Email address <span className="text-accent-deep">*</span>
         </label>
         <input {...fieldProps("email")} type="email" autoComplete="email" inputMode="email" defaultValue={values?.email} placeholder="you@example.com" />
         {errorText("email")}
@@ -161,7 +160,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
 
       <div>
         <label htmlFor={id("phone")} className={label}>
-          Phone / WhatsApp <span className="text-gold-deep">*</span>
+          Phone / WhatsApp <span className="text-accent-deep">*</span>
         </label>
         <input {...fieldProps("phone")} type="tel" autoComplete="tel" inputMode="tel" defaultValue={values?.phone} placeholder="+27 00 000 0000" />
         {errorText("phone")}
@@ -169,7 +168,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
 
       <div className="sm:col-span-2">
         <label htmlFor={id("service")} className={label}>
-          Service of interest <span className="text-gold-deep">*</span>
+          Service of interest <span className="text-accent-deep">*</span>
         </label>
         <div className="relative">
           <select {...fieldProps("service")} defaultValue={defaultService} className="field appearance-none pr-12">
@@ -183,7 +182,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
             ))}
             <option value={GENERAL_ENQUIRY}>{GENERAL_ENQUIRY}</option>
           </select>
-          <span className="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-gold-deep" aria-hidden>
+          <span className="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-accent-deep" aria-hidden>
             <svg width="12" height="8" viewBox="0 0 12 8" fill="none">
               <path d="M1 1.5 6 6.5l5-5" stroke="currentColor" strokeWidth="1.5" />
             </svg>
@@ -194,7 +193,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
 
       <div className="sm:col-span-2">
         <label htmlFor={id("message")} className={label}>
-          Message <span className="text-gold-deep">*</span>
+          Message <span className="text-accent-deep">*</span>
         </label>
         <textarea
           {...fieldProps("message")}
@@ -214,8 +213,7 @@ export function ContactForm({ defaultServiceSlug }: { defaultServiceSlug?: strin
 
       <div className="flex flex-col gap-5 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
         <p className="max-w-sm text-xs leading-relaxed text-muted">
-          By submitting, you agree that we may contact you about your enquiry. Please do not include
-          passport numbers or other sensitive identity details in this form.
+          Please don&rsquo;t include passport numbers or other sensitive details.
         </p>
         <button type="submit" disabled={pending} className={buttonClass("dark", "min-w-[13rem]")}>
           {pending ? (

@@ -32,21 +32,17 @@ export const services: Service[] = [
     icon: "passport",
     title: "Nigerian Passport Application Assistance",
     shortTitle: "Passport Application",
-    summary:
-      "Support and guidance with Nigerian passport application processes, documentation and application requirements.",
-    description:
-      "Applying for or renewing a Nigerian passport involves several steps, each with its own requirements. We help you understand what applies to your situation, prepare your documents carefully and follow the correct official procedure with confidence.",
+    summary: "Guidance on requirements, documents and the application process.",
+    description: "We help you understand what your passport application needs and prepare it correctly.",
     involves: [
-      "An initial conversation to understand whether you need a new passport, a renewal or a replacement",
-      "A clear explanation of the official application steps and what to expect at each stage",
-      "A review of your documents to help reduce avoidable errors or omissions",
-      "Guidance on completing your application through the appropriate official channels",
+      "Confirm whether you need a new passport, renewal or replacement",
+      "Explain each official step",
+      "Review your documents before you apply",
     ],
     documents: [
-      "Proof of Nigerian citizenship, such as a birth certificate or previous passport",
-      "Your National Identification Number (NIN)",
-      "A valid means of identification",
-      "Supporting documents that apply to your case, for example a change of name",
+      "Proof of citizenship (e.g. birth certificate)",
+      "Your NIN",
+      "Valid means of identification",
     ],
     timeframeClaim: "passportTimeframe",
   },
@@ -55,20 +51,16 @@ export const services: Service[] = [
     icon: "tracking",
     title: "Passport Application Tracking",
     shortTitle: "Application Tracking",
-    summary:
-      "Assistance with monitoring application progress and understanding available application status updates.",
-    description:
-      "Waiting on an application can be uncertain. We help you follow the progress of your passport application and explain what each available status update means, so you always know where things stand and what comes next.",
+    summary: "Help following your application and understanding status updates.",
+    description: "We help you check your application and explain what each update means.",
     involves: [
-      "Help checking the status of your application using official tracking tools",
-      "Plain-language explanations of status updates",
-      "Guidance on next steps when an update requires action from you",
-      "Ongoing communication while your application is in progress",
+      "Check your status on official tracking tools",
+      "Explain updates in plain language",
+      "Advise on any next steps",
     ],
     documents: [
-      "Your application reference or tracking details",
-      "The payment or acknowledgement receipt for your application",
-      "The details you provided in your original application",
+      "Application reference number",
+      "Payment or acknowledgement receipt",
     ],
   },
   {
@@ -76,20 +68,16 @@ export const services: Service[] = [
     icon: "nin",
     title: "NIN Application Assistance",
     shortTitle: "NIN Application",
-    summary:
-      "Guidance and support with National Identification Number application processes.",
-    description:
-      "Your National Identification Number is an essential part of many official processes, including passport applications. We guide you through the NIN enrolment and related procedures so you understand the requirements before you begin.",
+    summary: "Guidance with the National Identification Number process.",
+    description: "We guide you through NIN enrolment so you are prepared before you begin.",
     involves: [
-      "An explanation of the NIN enrolment process and its requirements",
-      "Help preparing the information and documents you will need",
-      "Guidance on where and how to complete enrolment through official channels",
-      "Support with understanding follow-up steps after enrolment",
+      "Explain enrolment requirements",
+      "Help prepare your documents",
+      "Point you to the right official centre",
     ],
     documents: [
-      "A valid means of identification or supporting identity documents",
-      "Proof of date and place of birth, where requested",
-      "Any additional documents required for your specific circumstances",
+      "Valid means of identification",
+      "Proof of date and place of birth, if requested",
     ],
     timeframeClaim: "ninTimeframe",
   },
@@ -98,21 +86,17 @@ export const services: Service[] = [
     icon: "evisa",
     title: "eVisa Application Assistance",
     shortTitle: "eVisa Application",
-    summary:
-      "Support with understanding eVisa requirements, documentation and application procedures.",
-    description:
-      "Electronic visa requirements differ from country to country and can change. We help you understand the requirements for your destination, prepare your documents and complete the online application process correctly.",
+    summary: "Support with eVisa requirements and the online application.",
+    description: "We help you understand your destination's eVisa rules and complete the application correctly.",
     involves: [
-      "Guidance on the eVisa requirements for your intended destination",
-      "Help organising the supporting documents the application asks for",
-      "Assistance with understanding the online application form",
-      "Support with following up after you submit",
+      "Check requirements for your destination",
+      "Organise supporting documents",
+      "Guide you through the online form",
     ],
     documents: [
-      "A passport valid for the period your destination requires",
-      "A recent passport-style photograph that meets the destination's specification",
-      "Travel details such as itinerary, accommodation or invitation letters, where required",
-      "Any supporting financial or employment documents your destination requests",
+      "Valid passport",
+      "Passport-style photograph",
+      "Travel details, if required",
     ],
   },
   {
@@ -120,40 +104,34 @@ export const services: Service[] = [
     icon: "document",
     title: "TC Document Assistance",
     shortTitle: "TC Document",
-    summary:
-      "Assistance with the relevant TC document application process and its documentation requirements.",
-    description:
-      "We provide guidance with the TC document application process, helping you understand the requirements, prepare the right supporting documents and follow the correct procedure.",
+    summary: "Assistance with the TC document application process.",
+    description: "We guide you through the TC document requirements and application.",
     involves: [
-      "An explanation of the TC document application requirements",
-      "Help preparing and reviewing your supporting documents",
-      "Guidance on submitting through the appropriate official channels",
+      "Explain the requirements",
+      "Review your supporting documents",
+      "Guide your submission",
     ],
     documents: [
-      "Requirements depend on your circumstances. We will confirm exactly what you need during your consultation.",
+      "Confirmed during your consultation",
     ],
     pendingNote:
-      "Client to confirm: the full name and exact description of the TC document before publishing.",
+      "Client to confirm: the exact name and description of the TC document.",
   },
   {
     slug: "immigration-consultation",
     icon: "consultation",
     title: "Immigration Consultation",
     shortTitle: "Consultation",
-    summary:
-      "Personalised guidance to help you understand documentation requirements and available application procedures.",
-    description:
-      "Not sure where to start? A consultation gives you the space to talk through your situation, ask questions and leave with a clear understanding of the documentation and procedures that may apply to you.",
+    summary: "Personalised guidance on documents and procedures.",
+    description: "Talk through your situation and leave with clear next steps.",
     involves: [
-      "A one-to-one conversation about your goals and circumstances",
-      "An overview of the documentation and procedures that may apply",
-      "Practical next steps tailored to your situation",
-      "Recommendations on which of our assistance services may help",
+      "One-to-one conversation",
+      "Overview of what applies to you",
+      "Clear next steps",
     ],
     documents: [
-      "Any identity or travel documents you already hold",
-      "Correspondence or reference numbers from any previous applications",
-      "A short list of the questions you would like answered",
+      "Any identity or travel documents you hold",
+      "Previous application references, if any",
     ],
   },
 ];

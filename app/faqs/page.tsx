@@ -35,10 +35,10 @@ export default function FaqsPage() {
       <PageHero
         title={
           <>
-            Frequently asked <span className="text-gold-warm italic">questions</span>
+            Frequently asked <span className="text-accent-light italic">questions</span>
           </>
         }
-        intro="Clear answers to the questions we hear most often. If yours is not here, our team will be glad to help."
+        intro="Quick answers to common questions."
         image="/images/above-clouds.jpg"
         imageAlt="Sunlight breaking through clouds seen from an aircraft"
       />
@@ -47,10 +47,7 @@ export default function FaqsPage() {
         <div className="container-x grid gap-16 lg:grid-cols-12">
           <aside className="lg:col-span-4">
             <Reveal className="lg:sticky lg:top-28">
-              <h2 className="display text-4xl leading-tight text-navy">We are here to help</h2>
-              <p className="mt-5 leading-relaxed text-muted">
-                Every application is different. Speak with our team for guidance on your specific situation.
-              </p>
+              <h2 className="display text-[1.9rem] leading-tight text-navy">We are here to help</h2>
               <div className="mt-8 flex flex-col gap-3">
                 <ButtonLink
                   href={whatsappLink(defaultWhatsappMessage)}
@@ -63,10 +60,6 @@ export default function FaqsPage() {
                   {site.contact.phoneDisplay}
                 </ButtonLink>
               </div>
-              <p className="mt-10 border-l-2 border-gold pl-5 text-sm leading-relaxed text-muted">
-                Our answers are general guidance. Official requirements, fees and timelines are set by the
-                relevant government authorities and may change.
-              </p>
             </Reveal>
           </aside>
           <Reveal delay={0.1} className="lg:col-span-8">
